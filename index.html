@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexora — Launch. Amplify. Dominate.</title>
+  <meta name="description" content="Nexora is the premium SaaS platform for crypto campaigns. Maximize exposure, connect with top influencers, and dominate the space." />
+  <meta name="theme-color" content="#0A0E1A" />
+
+  <!-- Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ========== NAVBAR ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" id="nav-logo">
+        <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="16" cy="16" r="14" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+          <path d="M10 22V10L22 22V10" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+        <span>Nexora</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#features" class="nav-link">Features</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#stats" class="nav-link">Stats</a></li>
+        <li><a href="#footer" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#hero" class="nav-cta cursor-pointer" id="nav-cta">Launch App</a>
+      <button class="mobile-toggle cursor-pointer" id="mobile-toggle" aria-label="Toggle Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <!-- Background Video -->
+    <video
+      autoplay
+      loop
+      muted
+      playsinline
+      preload="auto"
+      class="hero-video"
+      id="hero-video"
+    >
+      <source src="videos/cosmic-loop.mp4" type="video/mp4" />
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Gradient Glow Orbs -->
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+
+    <!-- Content -->
+    <div class="hero-content" id="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge__dot"></span>
+        <span>The Future of Promotion</span>
+      </div>
+      <h1 class="hero-title">
+        Start promoting on <span>Nexora</span>
+      </h1>
+      <p class="hero-subtitle">
+        Project owners can maximize exposure and connect with top influencers in the space.
+      </p>
+      <div class="hero-actions">
+        <a href="#features" class="btn btn--primary cursor-pointer" id="hero-cta">
+          Start Now
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="#how-it-works" class="btn btn--ghost cursor-pointer" id="hero-secondary-cta">
+          Learn More
+        </a>
+    </div>
+  </section>
+
+  <!-- ========== FEATURES SECTION ========== -->
+  <section class="section features" id="features">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Features</span>
+        <h2 class="section-title">Why <span>Nexora</span>?</h2>
+        <p class="section-desc">Everything you need to run powerful campaigns, backed by data and designed for growth.</p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="feature-card reveal" id="feature-1">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Influencer Network</h3>
+          <p class="feature-card__desc">Access a curated network of 500+ verified crypto influencers ready to amplify your message.</p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card reveal" id="feature-2">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"/><path d="M22 12A10 10 0 0 0 12 2v10z"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Real-Time Analytics</h3>
+          <p class="feature-card__desc">Track campaign performance with live dashboards, engagement metrics, and ROI insights.</p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card reveal" id="feature-3">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Secure Campaigns</h3>
+          <p class="feature-card__desc">Built-in smart contract escrow ensures fair payments and transparent campaign execution.</p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card reveal" id="feature-4">
+          <div class="feature-card__icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-card__title">Instant Deployment</h3>
+          <p class="feature-card__desc">Launch campaigns in minutes with AI-powered targeting and automated influencer matching.</p>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section class="section how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Process</span>
+        <h2 class="section-title">How It <span>Works</span></h2>
+        <p class="section-desc">Three simple steps to amplify your project's reach across the crypto ecosystem.</p>
+      </div>
+
+      <div class="steps-container">
+        <!-- Step 1 -->
+        <div class="step-card reveal" id="step-1">
+          <div class="step-card__number">01</div>
+          <div class="step-card__icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+            </svg>
+          </div>
+          <h3 class="step-card__title">Create Campaign</h3>
+          <p class="step-card__desc">Set your goals, budget, and target audience. Our AI assistant helps you craft the perfect brief.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="step-card reveal" id="step-2">
+          <div class="step-card__number">02</div>
+          <div class="step-card__icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            </svg>
+          </div>
+          <h3 class="step-card__title">Connect Influencers</h3>
+          <p class="step-card__desc">Browse verified influencers or let our algorithm match you with the best voices for your niche.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="step-card reveal" id="step-3">
+          <div class="step-card__number">03</div>
+          <div class="step-card__icon">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+            </svg>
+          </div>
+          <h3 class="step-card__title">Track Growth</h3>
+          <p class="step-card__desc">Monitor engagement, conversions, and reach with live analytics that update in real time.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Glowing Divider -->
+    <div class="glow-divider"></div>
+  </section>
+
+  <!-- ========== STATS / SOCIAL PROOF ========== -->
+  <section class="section stats" id="stats">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-label">Traction</span>
+        <h2 class="section-title">Trusted by <span>Thousands</span></h2>
+        <p class="section-desc">Numbers that speak louder than words. Join the fastest-growing campaign platform in Web3.</p>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card reveal" id="stat-1">
+          <div class="stat-card__value" data-target="10000" data-suffix="+">0</div>
+          <div class="stat-card__label">Campaigns Launched</div>
+        </div>
+        <div class="stat-card reveal" id="stat-2">
+          <div class="stat-card__value" data-target="2000000" data-suffix="+">0</div>
+          <div class="stat-card__label">Total Reach</div>
+        </div>
+        <div class="stat-card reveal" id="stat-3">
+          <div class="stat-card__value" data-target="500" data-suffix="+">0</div>
+          <div class="stat-card__label">Verified Creators</div>
+        </div>
+        <div class="stat-card reveal" id="stat-4">
+          <div class="stat-card__value" data-target="98" data-suffix="%">0</div>
+          <div class="stat-card__label">Satisfaction Rate</div>
+        </div>
+      </div>
+    </div>
+    <!-- Glowing Divider -->
+    <div class="glow-divider"></div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand -->
+        <div class="footer-brand">
+          <a href="#" class="nav-logo cursor-pointer">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="16" cy="16" r="14" stroke="#8B5CF6" stroke-width="2.5" fill="none"/>
+              <path d="M10 22V10L22 22V10" stroke="#8B5CF6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+            </svg>
+            <span>Nexora</span>
+          </a>
+          <p class="footer-brand__desc">The next-generation platform for crypto marketing and influencer campaigns.</p>
+          <div class="footer-socials">
+            <a href="#" class="footer-social cursor-pointer" aria-label="Twitter">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+            <a href="#" class="footer-social cursor-pointer" aria-label="Discord">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9a5 5 0 0 0-5-5H9a5 5 0 0 0-5 5c0 4 2 7 4 9l1 2h6l1-2c2-2 4-5 4-9z"/><circle cx="9.5" cy="10" r="1"/><circle cx="14.5" cy="10" r="1"/></svg>
+            </a>
+            <a href="#" class="footer-social cursor-pointer" aria-label="Telegram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21.198 2.433a2.242 2.242 0 0 0-1.022.215l-16.5 7.5a.75.75 0 0 0 .044 1.389l4.78 1.593 1.5 5a.75.75 0 0 0 1.276.33l2.175-2.35 4.25 3.13a1.5 1.5 0 0 0 2.324-.89l3-13.5a2.25 2.25 0 0 0-1.827-2.417z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links 1 -->
+        <div class="footer-links">
+          <h4 class="footer-links__title">Product</h4>
+          <ul>
+            <li><a href="#features" class="cursor-pointer">Features</a></li>
+            <li><a href="#" class="cursor-pointer">Pricing</a></li>
+            <li><a href="#" class="cursor-pointer">Integrations</a></li>
+            <li><a href="#" class="cursor-pointer">Changelog</a></li>
+          </ul>
+        </div>
+
+        <!-- Links 2 -->
+        <div class="footer-links">
+          <h4 class="footer-links__title">Resources</h4>
+          <ul>
+            <li><a href="#" class="cursor-pointer">Documentation</a></li>
+            <li><a href="#" class="cursor-pointer">API Reference</a></li>
+            <li><a href="#" class="cursor-pointer">Blog</a></li>
+            <li><a href="#" class="cursor-pointer">Community</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-newsletter">
+          <h4 class="footer-links__title">Stay Updated</h4>
+          <p>Get the latest updates on new features and campaigns.</p>
+          <form class="newsletter-form" id="newsletter-form" onsubmit="return false;">
+            <input type="email" placeholder="you@email.com" class="newsletter-input" id="newsletter-input" aria-label="Email for newsletter" required />
+            <button type="submit" class="newsletter-btn cursor-pointer" id="newsletter-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Nexora. All rights reserved.</p>
+        <div class="footer-bottom__links">
+          <a href="#" class="cursor-pointer">Privacy</a>
+          <a href="#" class="cursor-pointer">Terms</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
